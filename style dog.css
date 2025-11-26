@@ -1,0 +1,45 @@
+
+
+div {
+    display: inline-block;
+    width: 900px;
+}
+
+h2 {
+    color: blue;
+    display: inline-block;
+    width: 900px;
+    background: rgb(173, 173, 255);
+}
+
+.a1 {
+    display: inline-block;
+    width: 100px;
+}
+
+img {
+    width: 220px;
+    height: 231px;
+}
+
+font {
+    color: blue;
+}
+
+table {
+    border-style: hidden;
+}
+
+.ab2 {
+    color: darkblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ab3 {
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ab4 {
+    width: 1130px;
+}
